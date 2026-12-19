@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/Main.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/model/ATM.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/repository/AccountRepository.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/repository/AtmRepository.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/service/AuthService.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/service/ATMService.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/service/AccountService.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/model/Account.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/service/PINService.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/util/Hasher.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/util/SessionManager.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/util/AppContext.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/service/TransactionService.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/model/User.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/model/Customer.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/model/Receipt.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/model/Withdrawal.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/repository/FileManager.java</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/data/accounts.csv</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/data/transactions.csv</file>
+            <file>file:/C:/Users/abdo7g/OneDrive/Desktop/ATMSystem/ATMSystem/src/atm/model/Admin.java</file>
+        </group>
+    </open-files>
+</project-private>
